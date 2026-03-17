@@ -9,6 +9,7 @@
 - [3G and UMTS](#3g-and-umts)
 - [2G and GSM](#2g-and-gsm)
 - [Satellite Communications](#satellite-communications)
+- [IoT and Embedded Communication](#iot-and-embedded-communication)
 - [Software-Defined Radio](#software-defined-radio)
 - [Simulators and Testbeds](#simulators-and-testbeds)
 - [Spectrum and Signal Analysis](#spectrum-and-signal-analysis)
@@ -78,6 +79,20 @@ Tools, standards, and resources for SATCOM — LEO, MEO, GEO, and direct-to-devi
 - [Skyfield](https://github.com/skyfielders/python-skyfield) - Python library for computing satellite positions, passes, and ground track from TLE data.
 - [Space-Track.org](https://www.space-track.org/) - Authoritative source for Two-Line Element (TLE) orbital data, operated by US Space Command.
 - [Stellarium](https://github.com/Stellarium/stellarium) - Open-source planetarium with satellite module for real-time pass prediction and sky visualisation.
+
+## IoT and Embedded Communication
+
+Protocols, stacks, and toolkits for resource-constrained IoT devices and embedded wireless systems.
+
+- [Arduino MQTT (PubSubClient)](https://github.com/knolleary/pubsubclient) - Lightweight MQTT client library for Arduino, widely used in IoT sensor and actuator projects.
+- [Contiki-NG](https://github.com/contiki-ng/contiki-ng) - Open-source OS for the IoT featuring IEEE 802.15.4, 6LoWPAN, CoAP, and MQTT stacks.
+- [Eclipse Californium](https://github.com/eclipse-californium/californium) - Leading open-source Java CoAP framework for constrained IoT devices and gateways.
+- [ESP-IDF](https://github.com/espressif/esp-idf) - Espressif's official IoT development framework with built-in Wi-Fi, Bluetooth, MQTT, and HTTP/S stacks.
+- [LoRaWAN Specification](https://resources.lora-alliance.org/home) - LoRa Alliance's open specification for low-power wide-area IoT communication.
+- [Mbed TLS](https://github.com/Mbed-TLS/mbedtls) - Portable C-language TLS and cryptographic library targeting embedded and IoT systems.
+- [RIOT OS](https://github.com/RIOT-OS/RIOT) - Real-time operating system for IoT devices supporting 6LoWPAN, CoAP, MQTT-SN, and LoRaWAN.
+- [wolfSSL](https://github.com/wolfSSL/wolfssl) - Compact, fast TLS/SSL library targeting embedded and real-time systems with DTLS support.
+- [Zephyr Project](https://github.com/zephyrproject-rtos/zephyr) - Linux Foundation RTOS with broad networking support including Bluetooth, Wi-Fi, and Thread.
 
 ## Software-Defined Radio
 
