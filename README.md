@@ -1,6 +1,4 @@
-# Awesome Communication Systems
-
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Communication Systems [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > A curated list of awesome resources for communication systems — covering protocols, libraries, real-time tools, messaging infrastructure, IoT communication, security, courses, research papers, and communities.
 
@@ -17,6 +15,7 @@
   - [Courses](#courses)
 - [Research Papers](#research-papers)
 - [Communities](#communities)
+- [Contribute](#contribute)
 
 ## Protocols and Standards
 
@@ -96,7 +95,6 @@ Libraries, tools, and references for secure communication.
 - [GnuTLS](https://gitlab.com/gnutls/gnutls) - Secure communications library implementing TLS, DTLS, and related protocols with broad algorithm support.
 - [libsodium](https://github.com/jedisct1/libsodium) - Portable, easy-to-use crypto library for encryption, signatures, and key exchange in network applications.
 - [Matrix Protocol](https://github.com/matrix-org/matrix-spec) - Open standard for secure, decentralised, real-time communication with end-to-end encryption.
-- [MbedTLS](https://github.com/Mbed-TLS/mbedtls) - Lightweight, portable TLS implementation ideal for embedded and resource-constrained environments.
 - [OpenSSL](https://github.com/openssl/openssl) - Industry-standard toolkit implementing TLS/SSL and a broad cryptographic library.
 - [Signal Protocol](https://github.com/signalapp/libsignal) - State-of-the-art end-to-end encryption protocol powering Signal, WhatsApp, and other secure messengers.
 - [WireGuard](https://github.com/WireGuard/wireguard-go) - Modern, simple, and fast VPN tunnelling protocol designed as a more secure replacement for IPsec and OpenVPN.
