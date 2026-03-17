@@ -3,17 +3,17 @@
 > **Before opening a pull request**, search the existing list to make sure your suggestion is not already included.
 > Pull requests titled `Update README.md` will be closed without review — please use a descriptive title.
 
-Thank you for helping make this the most useful communication systems resource list. Every quality addition matters. 🙌
+Thank you for helping make this the most useful wireless and cellular communication systems resource list. Every quality addition matters. 🙌
 
 ---
 
 ## What Belongs Here
 
-This list targets **engineers, researchers, and students** working on communication systems. A resource is a good fit if it:
+This list targets **wireless engineers, researchers, and students**. A resource is a good fit if it:
 
+- Is directly relevant to **wireless or cellular communication** — 5G, 4G/LTE, 3G/UMTS, 2G/GSM, SATCOM, SDR, spectrum analysis, or wireless simulation.
 - Is **actively maintained** (significant activity in the last 12 months, or a stable long-term-support release).
-- Is **openly accessible** — free to read, access, or use without a paywall where possible.
-- Is **directly relevant** to communication protocols, tools, infrastructure, or education.
+- Is **openly accessible** — free to read, download, or use without a paywall where possible.
 - **Stands out** in some meaningful way: adoption, documentation quality, academic recognition, or unique capability.
 
 ---
@@ -22,11 +22,10 @@ This list targets **engineers, researchers, and students** working on communicat
 
 Please do not submit resources that:
 
+- Are unrelated to wireless or cellular communication (e.g., general networking, REST APIs, messaging queues).
 - Return a 404 or are otherwise unreachable.
 - Use plain `http://` — all links must use `https://`.
-- Are personal blogs or unofficial tutorials of low quality.
 - Duplicate something already on the list.
-- Are paywalled commercial products with no free tier.
 - Have been unmaintained for 2+ years with no active fork.
 
 ---
@@ -37,11 +36,12 @@ Before submitting, confirm **all** of the following:
 
 - [ ] I searched the list and confirmed this is not a duplicate.
 - [ ] The link opens correctly in a browser and uses `https://`.
+- [ ] The resource is directly related to wireless or cellular communication systems.
 - [ ] The resource has been active or maintained within the last 12 months.
 - [ ] I am submitting **one resource per pull request**.
 - [ ] My entry follows the format below exactly.
 - [ ] My description starts with a capital letter and ends with a period.
-- [ ] My PR title is descriptive (e.g. `Add mediasoup to Real-Time Communication`).
+- [ ] My PR title is descriptive (e.g. `Add srsRAN Project to 5G and Beyond`).
 
 ---
 
@@ -64,7 +64,7 @@ Follow the [sindresorhus/awesome](https://github.com/sindresorhus/awesome/blob/m
 **Example:**
 
 ```markdown
-- [NATS](https://github.com/nats-io/nats-server) - Simple, secure, and high-performance messaging system for cloud-native applications.
+- [srsRAN Project](https://github.com/srsran/srsRAN_Project) - Open-source, standards-compliant 5G RAN software stack from Software Radio Systems.
 ```
 
 ---
@@ -73,14 +73,16 @@ Follow the [sindresorhus/awesome](https://github.com/sindresorhus/awesome/blob/m
 
 | Section | What goes here |
 |---|---|
-| **Protocols and Standards** | Foundational specs and RFCs for communication |
-| **Libraries and Frameworks** | Open-source SDKs and toolkits |
-| **Real-Time Communication** | WebRTC servers, SFUs, and media servers |
-| **Messaging Systems** | Message brokers, queues, and event-streaming platforms |
-| **IoT and Embedded Communication** | Protocols and tools for resource-constrained devices |
-| **Security and Encryption** | TLS libraries, E2E encryption, and secure protocols |
-| **Books** | Open-access textbooks and reference materials |
-| **Courses** | Free university courses or MOOC-style learning |
+| **5G and Beyond** | 5G NR specs, open-source cores, Open RAN tools |
+| **4G and LTE** | LTE specifications, eNB/UE stacks, EPC implementations |
+| **3G and UMTS** | UMTS/WCDMA standards, HSPA resources, network stacks |
+| **2G and GSM** | GSM standards, open-source BTS, protocol analysers |
+| **Satellite Communications** | LEO/MEO/GEO tools, TLE trackers, ground station software |
+| **Software-Defined Radio** | SDR hardware, frameworks, receivers, and signal tools |
+| **Simulators and Testbeds** | NS-3 modules, MATLAB toolboxes, real-world testbeds |
+| **Spectrum and Signal Analysis** | RF monitoring, spectrum visualisers, signal decoders |
+| **Books** | Textbooks on wireless, cellular, and satellite systems |
+| **Courses** | Free university courses or MOOCs on wireless topics |
 | **Research Papers** | Foundational or influential peer-reviewed papers |
 | **Communities** | Forums, mailing lists, and community channels |
 
